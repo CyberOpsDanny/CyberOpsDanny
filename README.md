@@ -1,5 +1,5 @@
 <h1>Hi, I'm Daniel! 
-<h2>👨‍💻 Cybersecurity Projects:</h2>
+<h2>👨‍💻 IT/Cybersecurity Projects:</h2>
 
 - <b>Helpdesk Practice</b>
   - [VM - Windows 11 Initial Setup]( - https://github.com/CyberOpsDanny/Helpdesk_Labs)
