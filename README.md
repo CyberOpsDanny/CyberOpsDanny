@@ -4,6 +4,7 @@
 - <b>Helpdesk Practice</b>
   - [VM - Windows 11 Initial Setup]( - https://github.com/CyberOpsDanny/Helpdesk_Labs)
   - [DNS Troubleshooting and Servicenow Ticket]( - https://github.com/CyberOpsDanny/DNS-Troubleshooting)
+  - [Active-Directory-Enterprise-IT-Infrastructure-Lab]( - https://github.com/CyberOpsDanny/Active-Directory-Enterprise-IT-Infrastructure-Lab/blob/main/README.md)
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
